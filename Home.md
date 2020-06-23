@@ -15,7 +15,7 @@
    >  3. Suppose if a method in base class is deleted, then the classes extending it should be refactored, this is quite 
         complicated.
 3. Can we **overload a overridden method** from the base class ?
-   > In my perspective it is not possible. If I do so, compiler will throw me an error.
+   > In my perspective it is possible. 
 4. What is **Static** keyword, what purpose does it serve? 
    > The static makes an item non-instantiable,it means the static item cannot be instantiated. If the static modifier is 
      applied to a class then that class cannot be instantiated using the new keyword. If the static modifier is applied to 
